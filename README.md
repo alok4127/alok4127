@@ -4,7 +4,7 @@
 
 I build backend services in Java and Spring Boot and full-stack applications with React and TypeScript. I'm interested in reliable data processing, real-time systems and software that makes its results easy to verify.
 
-[Portfolio](https://alokramtekeportfolio.vercel.app/) · [Résumé](https://alokramtekeportfolio.vercel.app/assets/resume/AlokRamteke_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/alok-ramteke-921401345/)
+[Portfolio](https://alokramtekeportfolio.vercel.app/) · [Résumé](https://alokramtekeportfolio.vercel.app/assets/resume/Alok-Ramteke-Resume-2026-12.pdf) · [LinkedIn](https://www.linkedin.com/in/alok-ramteke-921401345/)
 
 ## Featured engineering projects
 
